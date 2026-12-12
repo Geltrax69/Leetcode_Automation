@@ -19,10 +19,9 @@ python3 scripts/daily.py --check    # fetch + print only, write nothing
 python3 scripts/daily.py --force    # re-fetch even if today is done
 ```
 
-Today (2026-12-01) is already fetched: **1201. Ugly Number III
-(Medium)** — `problems/1201-ugly-number-iii/`, stub in
-`solutions/python/1201-ugly-number-iii.py`. Solve it there, then log
-it with `scripts/track.py` (see README). A daily schedule for the
+The fetch is read-only (mirror APIs first, leetcode.com GraphQL last —
+see README "How the fetch works"). Solve in the generated stub, then
+log the real solve with `scripts/track.py`. A daily schedule for the
 fetch (what time?) is still to be picked.
 
 ## Naming
@@ -36,6 +35,8 @@ fetch (what time?) is still to be picked.
 - `data/progress.json` is the single source of truth for what's solved. Don't edit it by hand — use `scripts/track.py`.
 - `data/lists/` holds curated lists (NeetCode 150, Blind 75, topic lists, company lists) as plain `.md` / `.json` — add one when you pick a list to follow.
 
-## What this workspace does NOT do (yet)
+## What this workspace does NOT do
 
-- No fetching from leetcode.com, no login, no submission. Those need your explicit choice of method + scope first (see README "What to decide next").
+- No login, no solving, no submission — ever. It only fetches and
+  prepares problems for you to solve yourself (see README "Rules this
+  repo keeps").
