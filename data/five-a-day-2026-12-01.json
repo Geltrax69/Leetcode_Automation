@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-01",
+  "theme": "Binary Search",
+  "problems": [
+    {
+      "questionFrontendId": "69",
+      "title": "Sqrt(x)",
+      "titleSlug": "sqrtx",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Binary Search",
+        "Newton's Method"
+      ],
+      "link": "https://leetcode.com/problems/sqrtx/",
+      "problem_dir": "problems/0069-sqrtx",
+      "hint": "Binary search on the answer. The predicate x*x <= n is monotonic, so find the largest x with x*x <= n."
+    },
+    {
+      "questionFrontendId": "278",
+      "title": "First Bad Version",
+      "titleSlug": "first-bad-version",
+      "difficulty": "Easy",
+      "topics": [
+        "Binary Search",
+        "Interactive"
+      ],
+      "link": "https://leetcode.com/problems/first-bad-version/",
+      "problem_dir": "problems/0278-first-bad-version",
+      "hint": "Binary search on the version range. isBadVersion is the predicate \u2014 find the first True. Classic 'first true' shape."
+    },
+    {
+      "questionFrontendId": "875",
+      "title": "Koko Eating Bananas",
+      "titleSlug": "koko-eating-bananas",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "link": "https://leetcode.com/problems/koko-eating-bananas/",
+      "problem_dir": "problems/0875-koko-eating-bananas",
+      "hint": "Binary search on the eating speed k. 'Can finish in h hours at speed k' is monotonic in k. Hours for one pile = ceil(pile / k)."
+    },
+    {
+      "questionFrontendId": "1011",
+      "title": "Capacity To Ship Packages Within D Days",
+      "titleSlug": "capacity-to-ship-packages-within-d-days",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "link": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+      "problem_dir": "problems/1011-capacity-to-ship-packages-within-d-days",
+      "hint": "Binary search on the ship capacity. 'Can ship within D days at capacity C' is monotonic. Count days by greedily filling each day up to C."
+    },
+    {
+      "questionFrontendId": "1201",
+      "title": "Ugly Number III",
+      "titleSlug": "ugly-number-iii",
+      "difficulty": "Medium",
+      "topics": [
+        "Math",
+        "Binary Search",
+        "Combinatorics",
+        "Number Theory",
+        "Least Common Multiple",
+        "Euclidean Algorithm",
+        "Greatest Common Divisor",
+        "Inclusion-Exclusion Principle"
+      ],
+      "link": "https://leetcode.com/problems/ugly-number-iii/",
+      "problem_dir": "problems/1201-ugly-number-iii",
+      "hint": "Binary search on the answer n. Count numbers <= n divisible by a, b or c with inclusion-exclusion using LCMs: count(a)+count(b)+count(c)-count(lcm pairs)+count(lcm of all three)."
+    }
+  ],
+  "failed": []
+}

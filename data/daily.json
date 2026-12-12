@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "questionId": "2191",
+  "questionFrontendId": "2086",
+  "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+  "titleSlug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+  "difficulty": "Medium",
+  "topics": [
+    "String",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "link": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+  "source": "alfa-leetcode-api.onrender.com/daily",
+  "problem_dir": "problems/2086-minimum-number-of-food-buckets-to-feed-the-hamsters",
+  "fetched_at_utc": "2026-12-07T01:34:37+00:00"
+}

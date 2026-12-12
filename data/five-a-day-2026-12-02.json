@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-02",
+  "theme": "Union-Find + Binary Search warm-ups",
+  "problems": [
+    {
+      "questionFrontendId": "69",
+      "title": "Sqrt(x)",
+      "titleSlug": "sqrtx",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Binary Search",
+        "Newton's Method"
+      ],
+      "link": "https://leetcode.com/problems/sqrtx/",
+      "problem_dir": "problems/0069-sqrtx",
+      "hint": "Binary search on the answer. The predicate x*x <= n is monotonic, so find the largest x with x*x <= n."
+    },
+    {
+      "questionFrontendId": "278",
+      "title": "First Bad Version",
+      "titleSlug": "first-bad-version",
+      "difficulty": "Easy",
+      "topics": [
+        "Binary Search",
+        "Interactive"
+      ],
+      "link": "https://leetcode.com/problems/first-bad-version/",
+      "problem_dir": "problems/0278-first-bad-version",
+      "hint": "Binary search on the version range. isBadVersion is the predicate \u2014 find the first True. Classic 'first true' shape."
+    },
+    {
+      "questionFrontendId": "547",
+      "title": "Number of Provinces",
+      "titleSlug": "number-of-provinces",
+      "difficulty": "Medium",
+      "topics": [
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Graph Theory"
+      ],
+      "link": "https://leetcode.com/problems/number-of-provinces/",
+      "problem_dir": "problems/0547-number-of-provinces",
+      "hint": "Union-Find (or DFS) on the adjacency matrix. Union i and j whenever isConnected[i][j] is 1; the answer is the number of disjoint sets left."
+    },
+    {
+      "questionFrontendId": "684",
+      "title": "Redundant Connection",
+      "titleSlug": "redundant-connection",
+      "difficulty": "Medium",
+      "topics": [
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Graph Theory"
+      ],
+      "link": "https://leetcode.com/problems/redundant-connection/",
+      "problem_dir": "problems/0684-redundant-connection",
+      "hint": "Union-Find over the edges in order. The first edge whose endpoints are already in the same set is the redundant one \u2014 return it."
+    },
+    {
+      "questionFrontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "titleSlug": "smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Sorting"
+      ],
+      "link": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "problem_dir": "problems/1202-smallest-string-with-swaps",
+      "hint": "Union-Find over the swappable index pairs. Each connected component's indices can be freely rearranged, so sort each component's characters and place them back at its sorted indices."
+    }
+  ],
+  "failed": []
+}
